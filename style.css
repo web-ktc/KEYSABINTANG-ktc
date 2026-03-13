@@ -1,0 +1,76 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+/* navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:white;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:black;
+font-weight:500;
+}
+
+/* home */
+
+.container{
+display:flex;
+align-items:center;
+justify-content:center;
+height:80vh;
+gap:50px;
+}
+
+.profile{
+width:200px;
+border-radius:20px;
+}
+
+.text h1{
+font-size:40px;
+font-weight:bold;
+margin:0;
+}
+
+.text p{
+color:gray;
+margin-top:10px;
+}
+
+/* button */
+
+.btn{
+margin-top:20px;
+}
+
+.btn a{
+padding:10px 20px;
+border-radius:20px;
+text-decoration:none;
+color:white;
+margin-right:10px;
+}
+
+.about{
+background:linear-gradient(to right,#8fd3f4,#84fab0);
+}
+
+.hobby{
+background:linear-gradient(to right,#a6c0fe,#f68084);
+}
+
+/* page */
+
+.page{
+padding:80px;
+text-align:center;
+}
